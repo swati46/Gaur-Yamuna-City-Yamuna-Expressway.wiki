@@ -1,2 +1,3 @@
-Welcome to the Gaur-Yamuna-City-Yamuna-Expressway wiki!
+In this Project is a beautifully designed township- Gaur Yamuna City at Yamuna Expressway, It can be offering by 3 BHK and 4 BHK luxurious and Spacious Villas with number of size with a customer needs. Gaur Yamuna City Villas gives you an adventurous life as Ambitious Night Safari and Buddh International Circuit -F1 track is located in the vicinity of the project. Gaur Yamuna City Villas project provides smart amenities and Green lifestyle. You work so hard to give your loved ones a worth living life, now it’s your turn to live your life. So, give yourself an opportunity to live your life once again.
+
 For More Update:- http://www.gauryamunacity.org/
